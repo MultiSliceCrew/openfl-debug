@@ -96,7 +96,8 @@ class DebugOverlay extends Sprite
 		if (RenderInfo.available)
 		{
 			lines.push('Draws ${Std.int(RenderInfo.stat("drawCalls"))}  tris ${Std.int(RenderInfo.stat("triangles"))}  blend ${Std.int(RenderInfo.stat("shaderBlendDraws"))}');
-			lines.push('GPU ${RenderInfo.formatBytes(RenderInfo.stat("gpuMemory"))}  uploads ${Std.int(RenderInfo.stat("textureUploads"))}');
+			lines.push('GPU ${RenderInfo.formatBytes(RenderInfo.stat("gpuMemory"))}  textures ${Std.int(RenderInfo.stat("liveTextures"))}  uploads ${Std.int(RenderInfo.stat("textureUploads"))}');
+			lines.push('Programs ${Std.int(RenderInfo.stat("programSwitches"))}  targets ${Std.int(RenderInfo.stat("targetSwitches"))}  slow ${Std.int(RenderInfo.stat("slowFrames"))}');
 			lines.push('Render ${round(RenderInfo.stat("renderTime"))} ms');
 		}
 		else if (stage != null && stage.context3D != null)

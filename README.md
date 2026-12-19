@@ -2,13 +2,13 @@
 
 Debug tools for OpenFL games (and HaxeFlixel), built on top of [lime-debug](https://github.com/MultiSliceCrew/lime-debug). Like lime-debug, everything is turned on only in debug builds.
 
-- **Overlay**: FPS, frame time, worst frame, memory, draw calls, triangles, shader blend draws, GPU memory, texture uploads, render time, visible display objects and a frame time graph
+- **Overlay**: FPS, frame time, worst frame, memory, draw calls, triangles, shader blend draws, GPU memory, live textures, texture uploads, program and render target switches, slow frames, render time, visible display objects and a frame time graph
 - **Bounds view**: outlines the display object under the pointer with its path and size, or every visible object
 - **Display inspector**: the display list as JSON or text, search by name or type, objects under a point
 - **Screenshots** of the stage as `BitmapData`, PNG bytes or a file
 - **Debug server routes** and **commands** added to lime-debug
 
-Renderer numbers (draw calls, triangles, uploads) come from `openfl.display.RenderStats` in the [MultiSliceCrew OpenFL fork](https://github.com/MultiSliceCrew/openfl). With another OpenFL the overlay shows FPS, memory, GPU memory and object counts only.
+Renderer numbers (draw calls, triangles, uploads, switches, live textures) come from `openfl.display.RenderStats` in the [MultiSliceCrew OpenFL fork](https://github.com/MultiSliceCrew/openfl). With another OpenFL the overlay shows FPS, memory, GPU memory and object counts only.
 
 ## Install
 

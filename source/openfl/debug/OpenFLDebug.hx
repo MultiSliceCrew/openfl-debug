@@ -191,6 +191,9 @@ class OpenFLDebug
 			Watch.add("triangles", () -> RenderInfo.stat("triangles"), "openfl");
 			Watch.add("gpu memory", () -> RenderInfo.formatBytes(RenderInfo.stat("gpuMemory")), "openfl");
 			Watch.add("texture uploads", () -> RenderInfo.stat("textureUploads"), "openfl");
+			Watch.add("live textures", () -> RenderInfo.stat("liveTextures"), "openfl");
+			Watch.add("program switches", () -> RenderInfo.stat("programSwitches"), "openfl");
+			Watch.add("render target switches", () -> RenderInfo.stat("targetSwitches"), "openfl");
 		}
 	}
 
