@@ -1,0 +1,14 @@
+{
+	"name": "openfl-debug",
+	"url": "https://github.com/MultiSliceCrew/openfl-debug",
+	"license": "MIT",
+	"tags": ["openfl", "flixel", "debug", "overlay", "inspector", "profiler", "mobile"],
+	"description": "Debug tools for OpenFL games built on lime-debug: an on-screen stats overlay with frame graph, a display list inspector, bounds view, stage screenshots and debug server routes for renderer stats and the display tree.",
+	"version": "1.0.0",
+	"releasenote": "First release.",
+	"classPath": "source",
+	"contributors": ["Brenninho123"],
+	"dependencies": {
+		"lime-debug": ""
+	}
+}
